@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "name": "d2auto-keys",
+  "slots": {
+    "release:1.9.2+1": {
+      "dc252e98d07dcea6": "Ai52bsgFJ6YC7swVq8C97xPGeto6p1lNt_Cfbg4XXoetYSoPdR27CVOS9EhjR8PykgDUKx3C_8oD6TIzeaeS0qN9ZRHAL2IyiuQ8emfJJx3HqSdlosMIzr2vJ4Pq",
+      "f3d5ef91536e10c1": "A6ItGGbu1iSDc_nFLxdr9_FOvMvhAbQaF8F6PveJGXqw-o2w5tmGDJBzGf-bwr4WVwbzr2fBfsyGmrXPmbYc6oeJLgz_u0z5bTORLibZydViAs4ZkdFkXgqyXReM",
+      "7c050a3b480eb8f6": "A4lryY8pxmdcfbHpH4pmkFQHcnbhhkWkT3nImXZe4SbjywBHnxmrVeLaN1HitC_ZpsK7L5R1sulsrE6Bo1f_1xqoUHCnwq7mci-yBwPWFoJAU_luH8fIt0VBAyuY",
+      "5241bb044518705d": "A41YcHSS0rIl1PtylZLmz3HQltof1vzOMwnuHCCv7MHvkJmBQkWU0JyMIhHxZuOWDIZ9iDlDkXtaYebrPNZXettZpcPT9k6BiSdE5i1Pz1WiMq4gs6cfhipcoaBG",
+      "b17a1a3f614a1d75": "ApZXZ2h90m4gXtl0zo98x7GYuqOxO37zXXvM-oCoqo3R_2kxPuFUf5RvrNvKBsdUDb0saB2hB0g2faS-rBUKNEDUTAOlJBFvRTckuhxx1P3US5-2kpOuZqIp9eSO",
+      "ec2ce41caa9d7a2a": "A6f1OZMSxb30iUj4Q4GOoCxT7AgRhRJdE28PQstcGsVgyVsG9BlIrx4qCs7CKwQBMjFO0NeKISubOQQA2VDmFuZ_49mIPn00MqV-YuhLFQUta2gs3K2sYIamF392",
+      "6aed472229c96b56": "A3UvGA-jfYkwI-6pL9R2Y7l9hjN9PVHmE2z9dUASZCsCaBDNUH1MJWeCe-KRC-cUdj3--xw3IxwOHbFsDaZ2IYkDv3dWXhUnHlAQcspXh_oSUTCt61xE5hiK8Bx4",
+      "c6309dbce88c4260": "A3AqX5lg43u5FMNfmcFlA_zirF8N_bipxjRgAMVpCGBuhYIcRTJe428iqLeDao9YPwXNwEtA4DwTPO_GboF_l4c2vmc0-Mu72UQLiCXAMsksGj8QrNJ37E28nzuh",
+      "7ea1a1df70e78bf7": "AsH-ckLAnFOdZw2_0W3U8ctw2wOss7kkb7deQgjOyou4lrMISx0a2porkaTTUTosNq5w7ktgsZ6XG-Sp1Goc7X1HNHfY163iTPII78zZ2MFSKJ1HtjuWXQ66S2jF"
+    },
+    "release:1.9.2+2": {
+      "dc252e98d07dcea6": "A5-UolL8T7YbNMRSQgE2Ys725cEQ3uM0Ab3ez8Zm1qPa0CYGbKRLnYMq2p1NN1DTIw6-zUo3AYu7ySDYuJU0IsOwWu9RNkp-zsraEDXbARq-Sn7FOIXmuafc33aC",
+      "f3d5ef91536e10c1": "Al_UklJn181c73RNE8-21GeNKFqdoiQF1-98f9J2uOVHZznpt5BSuzpzuH1jeXwdQAqglRtVATRdQd17ouIVpDGbgu5NpUG0OvV2DpN0PJky9IQNhW-Ay1jSDTDm",
+      "7c050a3b480eb8f6": "AuEhvKluQd4SaQwLgzTjodSVK-frMmq3A6LOf9FBJCmqNlLjT7GKXpQdGF3zcO1k8vKYdB7dKpIEtUnSXLK-iOy_X9oSFwFaxKMsu_IwMMOYCthmdCGffsmc2T5K",
+      "5241bb044518705d": "Ao7rQwot7jad4Q2K9m3CAz4wiEh-e2BSgfr3i3RT7DqFSDUWPsar23mf5hb_CMsgZNja27tHq8o4MqBQ_uKgBaFOseUwxL3eroYcoEwfBZrwTHACTUDCVGdvmGxx",
+      "b17a1a3f614a1d75": "AkkA8MCjLg2HePRTEJlZkCBDkvFx0sdOrKK3TWTy02-xI390FNlZmaZ5qSJ8bOsT6Ei5msq0OzsP4rbsZv8PBHZymurZ5HO2sr2sZeW06lrZO1IvGBZVyZaFNfEz",
+      "ec2ce41caa9d7a2a": "A3NFh84N4lPwOx4-1-2jHQu7e4Igo1x_naDog62yHbZwV7ooe2dB0eULsYb4zw3WTnfeqR33guotru1t4rHlekL9fhKUGS-KHOBdZRQGnNowN0mwMRD9wx-DGqpQ",
+      "6aed472229c96b56": "A1wbXRBRlwuCHm5QczNCQbt8rBxNzzL98j0n0Xv5QfBJAXQgmw9G6qOOm6KYbTOMeLr0upiJutdstg561gCvsbGxyPJ5gZEfdIhlarY9J36yOcP9ughWPzRv9nOu",
+      "c6309dbce88c4260": "ArLDZdTIyTJggnvJjuUOXmKwuulHNRgnTN2Nak2cUwWv3H9JkU8T2TIzDWiR8lj8eLoycGeXKZmqxsB0nOzLS7-fnYFOSopHg7YNVR_-u6S4gEX_BXlM0ScLHwE-",
+      "7ea1a1df70e78bf7": "A7B5dqvv5xPNgjyEf8OQmQ8pTRNgwIoyCctFIa6oImx65vMKIFF66BxRb7DFFQXHpNe_-H6o9CzWAR1YR6C_C3RRq8leuFlJqs4cMtR571bZoMUtaYBfMIgxxH1O"
+    },
+    "release:1.9.2+3": {
+      "dc252e98d07dcea6": "ApIXUOpQw4nsLi4WpV0sD-IUOZDthE-QBrpBJV2cgeZVZfiTMgzMrprlziK7k_3lfjpyksn0y2Co_PjlZDKJeJgATdefta71edzfbO67TlVui3upOqitcY2zNTHr",
+      "f3d5ef91536e10c1": "Ag_qEmrkyGD1sszH4C50oOJXlt2d64Ji7rdyPWnIO7lduLFVwDi0ceoVBvOyJgn7ncMdmyrLggISPAIPKPFyzdU1H5g1x3oGdyNkZtgorn_FxfLVJloPwDVcjIfB",
+      "7c050a3b480eb8f6": "A8ATsSZq-WeUq-6xkiupjkOsCDmQn3YdTi0IzFNG1nrQGX8fo9aGPF2XS7LKouuTIXfmJYxm92xo4ndfpAzNFktJQCrb7ZOIPsr5EvxqqFvBYRzEwTw7ylFtf5Km",
+      "5241bb044518705d": "ApdE0fyhrZMrkiXaIGi5Gm4OR8l9DnI_DJAdhL9WrSkTF8bsH2S4QmTLm-4sFwV5DRbu3aoA3wI5_7JVQvnEtpaDSFuaM4h6LM3AOyibyYu1TEjRl_OLNYEnI3LW",
+      "b17a1a3f614a1d75": "An7rXY00Q_9JceZU1-aOEMxdCkrHF8O-B9oHKUdr5tyBNA1E_cBdOI-5AS10LbfT4Zz94wxVH7M1RSnkyejzENNDoy5Z-_d8J91QSz2cWXk9nCPbRViGqDRUF5an",
+      "ec2ce41caa9d7a2a": "A-Nn6NY_m0llM2lBWHNenqewP414yNdJZxMNa98EI0_Mnfh-GaFcll8l4qdMr0Aa52Z4-2a1_r15HHGmpMol_vmeRSuiDdfWC275VNb2QRORh7zmmJ0OKWgijSx1",
+      "6aed472229c96b56": "Ai8v_qC7DXJuvftZcAujR5elrvhQ8jSlXvOBBRRNE75AHSHcAqE__pKsP-2ec8p0dHmf5VyBEHwkL1ZzlXmFBw_Ml1PnXbpeaG18RYqIGpd_5HJmsyI10-cd4hEm",
+      "c6309dbce88c4260": "Aw8yHj4m33T3PA4tjBLz6IzKh7hN8wWBq9yDto1u0KI32r8v8Je5kvVtEGw8WUZp0P4-7cZIsff7rBdOGerwkmJCxOx7e7YH2arAhnOwaBc_zYmmNbamTwztMZ87",
+      "7ea1a1df70e78bf7": "AsRr9PWufYLPCkXtj6j6jQP6Pv0Zz32z_olEv4If8RNn7s2shNq2V-u7osHaXjxUslaxnpPgaSEMkC4MjwvrbZzj36G6jI9g8pT_6CTx6QRnAe0awzv_xPaxAVKP"
+    },
+    "release:1.9.3+0": {
+      "dc252e98d07dcea6": "AlqSMGMN3DvRVQ9quzanQAtHB6dIfKWLrdF22XLpjznnOSsv-Pcv_WMwj_Ed0oo4rt7FQkYJWtxIgCla_7_smGD8Y35rHipmZoF-rmLcRG1YioOe2I86H22L5ua5",
+      "f3d5ef91536e10c1": "AhdX8AUVhUKG7BxHX5mZVsHj_GRoU5mFZUdJbMe-zKpGhJ5Hbk786G2-lGyalS7ImL4eyjayPgQwe2i3NEhyFkFixj9l5-ZlpNoUI76CFS429TBbY457PqGZG8Qs",
+      "7c050a3b480eb8f6": "AucPTDaYdt6W2LmQeddtVCo6yqOxkoYP3Sm7fKIEMdIqSeUMps5sr_zzV4IdQEandk0FtwDuMacwL59Alt2Kf8qGV28Hw4CQb59PPjfgtNiEAP6Q3IkW77f-8fnm",
+      "5241bb044518705d": "Ao915kR4slX_2Nx1k4sEDYE4lQdqPZgUrZBCgFWoHnwJOTf7_hQWyTPizl7_FKbN9lE6YRX1CH-KkS55ss3ZJ5eoqiXXUwnDyJGyUHsjC2rRuZMIJw5UCw0l-q8k",
+      "b17a1a3f614a1d75": "AnBWnJl6zYw3qy33VHpv0mq-2zIMHOu4IZq_mdN2hQ0ruqs6YLnqO3A7GamH1KI6ZgL6RIZufLi0ZZFfVB_ufxO2PU3xgCriH9wIIYBB2dHvqrlgqbkQXPVp14zV",
+      "ec2ce41caa9d7a2a": "AkdkwxLjKGoiNRwav3ZBn2bk296aWWgPrvs4SDPlWyWyW5KrMQX1wDP72VZJtpy-v-euv1-sMZ_kAPqHPdlylR5tYjiJQtf8mTtMjlOtdgyRjELg9Lfu5JYmrg10",
+      "6aed472229c96b56": "A2fHPxI6FE2iEEjX8rR2HgyZhb8_xEOARWF0YWSAMY3lhChX-Xu_Osd603-0cyhaeQODap5mG4gbLznwsWBxKiTH4ElmKJ4e2WKNtnhG_zTcboc_PzSRTinIvD6O",
+      "c6309dbce88c4260": "AqWSUt-p_P0LbN0XyYU7tL941h4eDENGTBO6XVvgZJJC68v8QH0yDehs5-_vTjWQU_MJP_ooCl9kB8e_9kJhAG9PZAsDMG-g_hu-VgQCNtv_2pNZkVjwsuFs8H13",
+      "7ea1a1df70e78bf7": "Aj2CnkXwADpQ0wmyHu6eW-ZRPSVs2ggnsqCsvVosCSmAZrUPvDPQ0O-j9UuxshOGd5v9nF73E5Op6GcqQzGdfp8QsiDVSrTZE8SkQyHGYYdE_bkVxucJRiec_B9k"
+    }
+  }
+}
