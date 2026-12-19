@@ -45,7 +45,7 @@
     "1.5.5": "2026-11-20T22:23"
   },
   "pass": {
-    "seq": 29957738,
+    "seq": 29961691,
     "need": 1,
     "stop": [
       "00ac6b6305812255",
@@ -74,6 +74,7 @@
       "a7897118cc0db92f",
       "aafe08c2058c60d8",
       "ab004fa1cb6feb22",
+      "bc9af057d769c43a",
       "cf13d11faf06f708",
       "e3ec1a4a76bc8b86",
       "f2033a7349aa2108",
@@ -96,6 +97,10 @@
         "p": "BnZSUMAAAwAAAcmLIgM95BHBtquJ9DFwRqQW1srQj940Ql0R22zZid_TJVj1gBO1TYrg0zBkbUFvXqjuR4WOqYT8Pv0p4o-zifDe9osVttkD-oAvn49zRcdEbQTT2w"
       },
       {
+        "k": "fbc28c85759fe93b",
+        "p": "BuRA5O0ABAAAAclYZwPz1e-RU24QwaouzQCyhddbsT_aVKiozFLuKYaVIE04sMAKhlSOXe8Fvd6dyZc2JyMNuRHFT9Bc73ge4crHnch41Qjci0I1bCeg7bqVzhNf6Q"
+      },
+      {
         "k": "fc746d1fa2a17d3e",
         "p": "BihK47QABAAAAclYaQN8BQo7SA649phu37gRZD3U1Wm2bIXWsM4y1SDeLkpCfXgjw3Ykw6WeYU50Kuw4907TDKckoP1x-2DD27GzurMkr6sMbVY3cvXqqDHUsXM2NA"
       },
@@ -104,7 +109,7 @@
         "p": "BnZSUMAABAAAAcmLIgM95BHBtquJ9DFwRqQW1srQSekP-GRWpafpqhwIaomY0ecO-_R9GE5HA-aElKKwcfGXaemDWzYdDmRmNEAvlXjRTt0pLXOgu-VDWvkGVAbryw"
       }
     ],
-    "sig": "8cuYpk2gBiS1gZY_jbidltjsO9UXOqTKTc8JXHQQeNUKf4RnAfZLHwGVwgf8ojvHh0_ePxXzbA6MpWGHYByHYw"
+    "sig": "tdc90KcICDWCXNym_YcXV2__58hyV7lRhYLyBuNagN5lQ9SrosaAU8L8-agdnVHo72b7ERn2dv3bcw5hHQrZPg"
   },
   "changes": [
     {
