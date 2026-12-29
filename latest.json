@@ -46,42 +46,10 @@
     "1.5.5": "2026-11-20T22:23"
   },
   "pass": {
-    "seq": 29962807,
+    "seq": 29975511,
     "need": 1,
     "stop": [
-      "00ac6b6305812255",
-      "06f8bc8790a3b312",
-      "1725458da8a12578",
-      "19c2f1a38cce838f",
-      "1cb52834fa9139f3",
-      "2fb2c8b89f9a68c9",
-      "3bc201f498ee6ff5",
-      "45089c760c9fbd52",
-      "4625eaf65ab930bc",
-      "5a75b12ca96e674e",
-      "5af3597c68cd22bf",
-      "6ae369d5c57e68ac",
-      "6bb8e4e6d14ad345",
-      "6c46e9a2fdfcb9c5",
-      "756f7dbec0f946ce",
-      "808695dd36da43d0",
-      "82188e773dcadb94",
-      "8cc8ed8c780e681b",
-      "902d9de54a2fe1f4",
-      "93015b79737a9b4f",
-      "93db7dadc00b7163",
-      "98bdec74b783f9b8",
-      "9d250a841a3b7013",
-      "a7897118cc0db92f",
-      "aafe08c2058c60d8",
-      "ab004fa1cb6feb22",
-      "bc9af057d769c43a",
-      "cf13d11faf06f708",
-      "e3ec1a4a76bc8b86",
-      "f2033a7349aa2108",
-      "f53fffd80f6158b6",
-      "fad0ebb76180defb",
-      "fe0eb0f171820617"
+      "4625eaf65ab930bc"
     ],
     "give": [],
     "give2": [
@@ -110,6 +78,10 @@
         "p": "Bi95mrwAAwAAAcoBKgOxeho_YUoddWkfjY4TwfrFM61EdK0TnSXDxxuBxAilXVi0mkbeB9niM4kOIk9L8HT4h6n0pCDpcTJb5ongn5hnG9e9z8NmPQA8FmPeMpzQEA"
       },
       {
+        "k": "ea2cab92ea032312",
+        "p": "BnZSUMAAAwAAAcoz4gM95BHBtquJ9DFwRqQW1srQX0f_ovDrVx0HqNkojl_dlp9NCmg8CfdB-WCnpxnY82ddug-jAuHPJVNSyPS44U7l_74u56k-sqjTpt8qXhwb8Q"
+      },
+      {
         "k": "eba0cff54b2cbd4b",
         "p": "Bm1KPsUAAgAAAcoCKwPGMJ286IxCYIDg7fw6ESQ8WYY6DTynEx9VPTlI8kzrspHl0xV_iSXeB7rElKBFCSkkVK_RQ7N-h_4uuh6LaU58dmG_qkix14tgzLd_r4-v8Q"
       },
@@ -120,9 +92,13 @@
       {
         "k": "fc746d1fa2a17d3e",
         "p": "BihK47QABAAAAcoBKQN8BQo7SA649phu37gRZD3U5rkfWHu0qKmgNklloCAJl1WZnR-WUhWrriMnemIwWewdSH22PvF6dB3ul8-OF8YktUtNJoI8V6ETEPr8L_-CLA"
+      },
+      {
+        "k": "fe9970005f2e631b",
+        "p": "BnZSUMAABAAAAcoz4gM95BHBtquJ9DFwRqQW1srQPfc8GEPJaiMD13sC6wTzDHHEaX7FSQJAp2FOzMhUeeQ6bloyMNwJxvPi2Md1YMeY5zhpwDkelwAxWtYbI-YCDQ"
       }
     ],
-    "sig": "LE52aSA2xeIxoa4b-kx1xVtsUjzO9K2opNh83SVYGkTJmKBWIeW6TWraM_yrkfv6MWFmee03vcFAdpenlq7y6Q"
+    "sig": "dOI2oNHC7dnAeKtfYRlaDfkNRjJZHTbe3Td1B7wAqbU7hWFQFAB_YDZVlTjdejy50VVGpD6bgh_foXnRlQlpIQ"
   },
   "changes": [
     {
